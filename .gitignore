@@ -1,0 +1,29 @@
+
+# Executables
+a.out
+steganography
+
+# Object files
+*.o
+
+# Debugging files
+*.out
+*.gch
+core
+
+# Build directories
+build/
+
+# Generated output files
+output/*
+
+# Keep output directory
+!output/.gitkeep
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*~
