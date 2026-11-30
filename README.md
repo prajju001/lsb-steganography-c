@@ -94,6 +94,11 @@ proj2_steganography/
 
 ### 1. Clone the repository
 
+```bash
+git clone https://github.com/prajju001/lsb-steganography-c
+cd https://github.com/prajju001/lsb-steganography-c
+```
+
 ### 2. Compile the source files
 
 ```bash
